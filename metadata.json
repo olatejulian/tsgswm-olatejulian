@@ -1,0 +1,10 @@
+{
+  "description": "A GNOME Shell extension that automatically centers, and resizes new windows with configurable margins.",
+  "name": "Gnome Shell Window Manager TS",
+  "shell-version": [
+    "48"
+  ],
+  "url": "https://github.com/olatejulian/tsgswm",
+  "uuid": "tsgswm@olatejulian",
+  "version": 1
+}

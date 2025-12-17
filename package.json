@@ -1,0 +1,27 @@
+{
+  "author": "Julian Olate <julian.lf.olate@example.com>",
+  "bugs": {
+    "url": "https://github.com/example/tsgswm/issues"
+  },
+  "description": "A TypeScript GNOME Extension",
+  "homepage": "https://github.com/example/tsgswm#readme",
+  "license": "MIT",
+  "name": "tsgswm",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/example/tsgswm.git"
+  },
+  "sideEffects": false,
+  "type": "module",
+  "version": "0.0.0",
+  "devDependencies": {
+    "eslint": "^9.32.0",
+    "eslint-plugin-jsdoc": "^51.4.1",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@girs/gjs": "4.0.0-beta.25",
+    "@girs/gnome-shell": "^48.0.2"
+  }
+}
